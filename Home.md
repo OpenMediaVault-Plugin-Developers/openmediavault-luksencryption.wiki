@@ -23,6 +23,8 @@ Thinking about how this would work: you could overwrite the header for an existi
 
 ## Links
 
-### Development thread on OMV forums: http://forums.openmediavault.org/index.php/Thread/11674-openmediavault-luksencryption/
+#### Development thread on OMV forums
+http://forums.openmediavault.org/index.php/Thread/11674-openmediavault-luksencryption/
 
-### 'User' thread on OMV forums: http://forums.openmediavault.org/index.php/Thread/11592-LUKS-disk-encryption-plugin
+#### 'User' thread on OMV forums
+http://forums.openmediavault.org/index.php/Thread/11592-LUKS-disk-encryption-plugin
